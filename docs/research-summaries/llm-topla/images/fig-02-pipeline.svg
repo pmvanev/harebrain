@@ -1,0 +1,68 @@
+<svg viewBox="0 0 560 314" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pipeline: a pool of eight or six models feeds a pruning step that scores teams by focal diversity, plus validation accuracy where available. The chosen team feeds one of two trained combiners: TOPLA-Weighted, an MLP with two hidden layers of 100 units reading answer probabilities for multiple-choice and short answers, or TOPLA-Summary, a 149-million-parameter sequence-to-sequence model reading all answers for free text. Labelled examples from the target task feed both pruning and combining.">
+  <style>
+    .ink            { color: #1a1810; }
+    .muted          { color: #5d553f; }
+    .rule-soft      { color: #d4c8a4; }
+    .oxblood        { color: #8b1f2c; }
+    .blueprint      { color: #1f4f7a; }
+    .sage           { color: #4f6b3f; }
+    .blueprint-tint { color: rgba(31, 79, 122, 0.10); }
+    .oxblood-tint   { color: rgba(139, 31, 44, 0.08); }
+    .sage-tint      { color: rgba(79, 107, 63, 0.12); }
+    @media (prefers-color-scheme: dark) {
+      .ink            { color: #ede2c4; }
+      .muted          { color: #a89c7d; }
+      .rule-soft      { color: #3a3327; }
+      .oxblood        { color: #e09098; }
+      .blueprint      { color: #88c0e8; }
+      .sage           { color: #b1c98c; }
+      .blueprint-tint { color: rgba(136, 192, 232, 0.12); }
+      .oxblood-tint   { color: rgba(224, 144, 152, 0.12); }
+      .sage-tint      { color: rgba(177, 201, 140, 0.16); }
+    }
+  </style>
+
+  <text class="muted" x="280" y="20" fill="currentColor" font-family="Fraunces, serif" font-size="13" font-style="italic" text-anchor="middle">prune by shared failure, then train a combiner</text>
+  <rect class="oxblood-tint" x="14" y="84" width="96" height="76" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="84" width="96" height="76" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="62" y="108" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">model pool</text>
+  <text class="muted" x="62" y="126" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">N = 8 or 6</text>
+  <text class="muted" x="62" y="141" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">2B to 70B, MoE</text>
+  <rect class="blueprint-tint" x="150" y="84" width="118" height="76" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="150" y="84" width="118" height="76" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="209" y="106" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">prune the team</text>
+  <text class="muted" x="209" y="123" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">score = focal</text>
+  <text class="muted" x="209" y="136" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">diversity (+ val.</text>
+  <text class="muted" x="209" y="149" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">accuracy)</text>
+  <line class="muted" x1="110" y1="122" x2="143.0" y2="122.0" stroke="currentColor" stroke-width="1.2"/>
+  <polygon class="muted" points="150,122 143.0,118.5 143.0,125.5" fill="currentColor"/>
+  <line class="muted" x1="268" y1="122" x2="293.0" y2="122.0" stroke="currentColor" stroke-width="1.2"/>
+  <polygon class="muted" points="300,122 293.0,118.5 293.0,125.5" fill="currentColor"/>
+  <rect class="sage" x="300" y="34" width="172" height="176" rx="7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text class="muted" x="386" y="48" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">trained combiner, one of:</text>
+  <rect class="sage-tint" x="310" y="56" width="152" height="68" rx="5" fill="currentColor"/>
+  <rect class="sage" x="310" y="56" width="152" height="68" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="386" y="73" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">TOPLA-Weighted</text>
+  <text class="muted" x="386" y="88" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">MLP, 2 × 100 hidden</text>
+  <text class="muted" x="386" y="101" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">reads answer odds</text>
+  <text class="muted" x="386" y="114" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">choice, short answer</text>
+  <rect class="sage-tint" x="310" y="132" width="152" height="68" rx="5" fill="currentColor"/>
+  <rect class="sage" x="310" y="132" width="152" height="68" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="386" y="149" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">TOPLA-Summary</text>
+  <text class="muted" x="386" y="164" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">149M-param seq2seq</text>
+  <text class="muted" x="386" y="177" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">reads all answers</text>
+  <text class="muted" x="386" y="190" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">any task, free text too</text>
+  <line class="muted" x1="472" y1="122" x2="491.0" y2="122.0" stroke="currentColor" stroke-width="1.2"/>
+  <polygon class="muted" points="498,122 491.0,118.5 491.0,125.5" fill="currentColor"/>
+  <circle class="ink" cx="519" cy="122" r="21" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="519" y="125" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">answer</text>
+  <rect class="oxblood-tint" x="150" y="234" width="322" height="44" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="150" y="234" width="322" height="44" rx="5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text class="ink" x="311" y="253" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">labelled examples from the target task</text>
+  <text class="muted" x="311" y="269" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">7,472 GSM8k · 20,000 SearchQA · 40,000 XSum</text>
+  <line class="oxblood" x1="209" y1="234" x2="209.0" y2="167.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <polygon class="oxblood" points="209,160 205.5,167.0 212.5,167.0" fill="currentColor"/>
+  <line class="oxblood" x1="386" y1="234" x2="386.0" y2="217.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <polygon class="oxblood" points="386,210 382.5,217.0 389.5,217.0" fill="currentColor"/>
+  <text class="ink" x="280" y="300" fill="currentColor" font-family="Fraunces, serif" font-size="11" font-style="italic" text-anchor="middle">both stages need labels: failures to score the team, answers to fit the combiner</text>
+</svg>

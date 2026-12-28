@@ -11,6 +11,13 @@ Design-journal notes on game-AI primitives, statecharts, and LLM agency.
 | [Traditional Game AI *Primitives*](docs/game-ai/game-ai.md) | The first-class building blocks of game-AI design, annotated for what ships in Unreal. |
 | [Expectation-Driven Development](docs/edd/edd.md) | A validation framework for AI-agent code — the editor's tools, not the author's. |
 
+## PHAROS
+
+Design notes for PHAROS, a planned agent harness driven by MPL charts:
+
+- [PHAROS: what we discussed](docs/pharos/pharos-conversation.md): the harness, its command line, and Terminal-Bench as the test.
+- [MPL and LangGraph: what we discussed](docs/pharos/mpl-langgraph-conversation.md): what MPL adds, how a LangGraph backend would work, and what could be proved.
+
 ## Research summaries
 
 Distilled readings of external papers and articles, under [`docs/research-summaries/`](docs/research-summaries/). Each summary lives in its own directory following the same convention:
@@ -43,6 +50,10 @@ Distilled readings of external papers and articles, under [`docs/research-summar
 | [Multi-Agent Debate for LLM Judges, *deliberated*](docs/research-summaries/judge-debate/judge-debate.md) | Collaborative debate beats majority voting — but only with a correct seed; the productive counterweight to Sage's "debate hurts," resolved by protocol (PDF included). |
 | [CollabEval, *convened*](docs/research-summaries/collabeval/collabeval.md) | The soft-critic panel as a guarded HSM: independent eval → consensus gate → bounded discussion → strong-judge fallback; orchestration, not averaging (PDF included). |
 | [When "Better" Prompts Hurt, *iterated*](docs/research-summaries/eval-driven-iteration/eval-driven-iteration.md) | Define-Test-Diagnose-Fix + MVES; a generic "be helpful" prompt silently broke grounding — the empirical case for the cage (PDF included). |
+| [Scaling Test-Time Compute, *rationed*](docs/research-summaries/test-time-compute/test-time-compute.md) | Revise or search, routed by difficulty; the conditions behind "beats a 14× larger model," and where extra inference buys nothing (PDF included). |
+| [LLM-TOPLA, *pruned*](docs/research-summaries/llm-topla/llm-topla.md) | Choose a model team by how rarely its members fail together, then train a combiner on labelled data; five copies versus five models stays untested (PDF included). |
+| [CTTS, *pooled*](docs/research-summaries/ctts/ctts.md) | Collective test-time scaling: ten different LLMs add about nine points, a mixture of reward models under two; the lead shrinks against stronger baselines (PDF included). |
+| [Pareto-Optimal Test-Time Scaling, *budgeted*](docs/research-summaries/pareto-test-time/pareto-test-time.md) | Self-consistency, self-refinement, debate, and mixture-of-agents on one compute axis: vote up to 3×, three proposers plus an aggregator at about 4×, and strong proposers or no panel (PDF included). |
 | [A harness for every task](docs/research-summaries/dynamic-workflows/article.md) | Dynamic workflows in Claude Code ([summary](docs/research-summaries/dynamic-workflows/summary.md)). |
 | [Synthetic Scars, *collected*](docs/research-summaries/synthetic-scars/synthetic-scars.md) | Randal Schwartz's nine-part practitioner series on teaching coding agents to learn from failure: scars, Makefile gates, `init.d` state, pre-training gravity, and the Flores handshake. One summary per part, plus an overview; together the parts climb toward the cage one rung at a time (DEV Community). |
 | [Project Vend, *unsupervised*](docs/research-summaries/project-vend/project-vend.md) | The month Claude ran an office vending machine as "Claudius" — hallucinated its own body, wired money to a nonexistent account, lost 17% on tungsten cubes; the cage's negative case, run by the lab that built the brain (Futurism / New Yorker). First of three field reports. |

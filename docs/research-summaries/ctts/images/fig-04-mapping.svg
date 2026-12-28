@@ -1,0 +1,83 @@
+<svg viewBox="0 0 560 376" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two-column mapping: CTTS constructs on the left in oxblood map by dashed lines to harebrain constructs on the right in blueprint.">
+  <style>
+    .ink            { color: #1a1810; }
+    .muted          { color: #5d553f; }
+    .rule-soft      { color: #d4c8a4; }
+    .oxblood        { color: #8b1f2c; }
+    .blueprint      { color: #1f4f7a; }
+    .sage           { color: #4f6b3f; }
+    .blueprint-tint { color: rgba(31, 79, 122, 0.08); }
+    .oxblood-tint   { color: rgba(139, 31, 44, 0.07); }
+    .sage-tint      { color: rgba(79, 107, 63, 0.12); }
+    @media (prefers-color-scheme: dark) {
+      .ink            { color: #ede2c4; }
+      .muted          { color: #a89c7d; }
+      .rule-soft      { color: #3a3327; }
+      .oxblood        { color: #e09098; }
+      .blueprint      { color: #88c0e8; }
+      .sage           { color: #b1c98c; }
+      .blueprint-tint { color: rgba(136, 192, 232, 0.10); }
+      .oxblood-tint   { color: rgba(224, 144, 152, 0.10); }
+      .sage-tint      { color: rgba(177, 201, 140, 0.16); }
+    }
+  </style>
+  <text class="oxblood" x="126" y="22" fill="currentColor" font-family="Fraunces, serif" font-size="13" font-style="italic" text-anchor="middle">CTTS-MM</text>
+  <text class="blueprint" x="434" y="22" fill="currentColor" font-family="Fraunces, serif" font-size="13" font-style="italic" text-anchor="middle">harebrain</text>
+  <rect class="oxblood-tint" x="14" y="34" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="34" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="126" y="54" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">ten LLMs answer independently</text>
+  <rect class="blueprint-tint" x="322" y="34" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="322" y="34" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="434" y="54" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">parallel regions, one brain per region</text>
+  <path class="muted" d="M240 50 L320 50" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="74" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="74" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="126" y="94" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">mixture of reward models</text>
+  <rect class="blueprint-tint" x="322" y="74" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="322" y="74" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="434" y="94" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">a bank of soft critics</text>
+  <path class="muted" d="M240 90 L320 90" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="114" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="114" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="126" y="134" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">per-question critic selection (PRES)</text>
+  <rect class="blueprint-tint" x="322" y="114" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="322" y="114" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="434" y="134" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">utility scoring over critics</text>
+  <path class="muted" d="M240 130 L320 130" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="154" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="154" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="126" y="174" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">labeled question pool</text>
+  <rect class="blueprint-tint" x="322" y="154" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="322" y="154" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="434" y="174" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">critic track record on the blackboard</text>
+  <path class="muted" d="M240 170 L320 170" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="194" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="194" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="126" y="214" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">add an answer only if the score rises</text>
+  <rect class="blueprint-tint" x="322" y="194" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="322" y="194" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="434" y="214" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">a guarded self-transition</text>
+  <path class="muted" d="M240 210 L320 210" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="234" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="234" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="126" y="254" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">stop at no improvement; step cap</text>
+  <rect class="blueprint-tint" x="322" y="234" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="322" y="234" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="434" y="254" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">exit guard + budget HALT</text>
+  <path class="muted" d="M240 250 L320 250" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="274" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="274" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="126" y="294" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">Llama-3.3-70B aggregator</text>
+  <rect class="blueprint-tint" x="322" y="274" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="322" y="274" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="434" y="294" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">one LLM call at a Merge leaf</text>
+  <path class="muted" d="M240 290 L320 290" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="314" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="314" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="126" y="334" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">reward score as final authority</text>
+  <rect class="blueprint-tint" x="322" y="314" width="224" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="322" y="314" width="224" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="434" y="334" fill="currentColor" font-family="Fraunces, serif" font-size="10" text-anchor="middle">hard check first where one exists</text>
+  <path class="muted" d="M240 330 L320 330" fill="none" stroke="currentColor" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <text class="muted" x="280" y="368" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" text-anchor="middle">the last row is a replacement, not an equivalence</text>
+</svg>

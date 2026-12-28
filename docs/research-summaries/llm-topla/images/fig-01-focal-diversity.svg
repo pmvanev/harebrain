@@ -1,0 +1,202 @@
+<svg viewBox="0 0 560 286" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three teams of three models, each model wrong on two of six questions. When all three fail together focal diversity is 0 and majority vote gets 4 of 6. When failures overlap in pairs focal diversity is 0.5 and the vote gets 3 of 6. When no failures are shared focal diversity is 1 and the vote gets 6 of 6. Worked example, not data from the paper.">
+  <style>
+    .ink            { color: #1a1810; }
+    .muted          { color: #5d553f; }
+    .rule-soft      { color: #d4c8a4; }
+    .oxblood        { color: #8b1f2c; }
+    .blueprint      { color: #1f4f7a; }
+    .sage           { color: #4f6b3f; }
+    .blueprint-tint { color: rgba(31, 79, 122, 0.10); }
+    .oxblood-tint   { color: rgba(139, 31, 44, 0.08); }
+    .sage-tint      { color: rgba(79, 107, 63, 0.12); }
+    @media (prefers-color-scheme: dark) {
+      .ink            { color: #ede2c4; }
+      .muted          { color: #a89c7d; }
+      .rule-soft      { color: #3a3327; }
+      .oxblood        { color: #e09098; }
+      .blueprint      { color: #88c0e8; }
+      .sage           { color: #b1c98c; }
+      .blueprint-tint { color: rgba(136, 192, 232, 0.12); }
+      .oxblood-tint   { color: rgba(224, 144, 152, 0.12); }
+      .sage-tint      { color: rgba(177, 201, 140, 0.16); }
+    }
+  </style>
+
+  <text class="muted" x="280" y="20" fill="currentColor" font-family="Fraunces, serif" font-size="13" font-style="italic" text-anchor="middle">same accuracy, three failure patterns</text>
+  <text class="ink" x="100" y="48" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">fail together</text>
+  <text class="muted" x="100" y="62" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">identical copies, in the limit</text>
+  <text class="muted" x="28" y="86" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">M1</text>
+  <rect class="oxblood-tint" x="44" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="44" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="49" y1="79" x2="57" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="57" y1="79" x2="49" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="oxblood-tint" x="66" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="66" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="71" y1="79" x2="79" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="79" y1="79" x2="71" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="blueprint-tint" x="88" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="88" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="110" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="110" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="132" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="132" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="154" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="154" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="muted" x="28" y="109" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">M2</text>
+  <rect class="oxblood-tint" x="44" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="44" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="49" y1="102" x2="57" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="57" y1="102" x2="49" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="oxblood-tint" x="66" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="66" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="71" y1="102" x2="79" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="79" y1="102" x2="71" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="blueprint-tint" x="88" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="88" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="110" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="110" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="132" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="132" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="154" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="154" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="muted" x="28" y="132" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">M3</text>
+  <rect class="oxblood-tint" x="44" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="44" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="49" y1="125" x2="57" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="57" y1="125" x2="49" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="oxblood-tint" x="66" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="66" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="71" y1="125" x2="79" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="79" y1="125" x2="71" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="blueprint-tint" x="88" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="88" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="110" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="110" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="132" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="132" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="154" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="154" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="muted" x="108" y="156" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">six questions →</text>
+  <text class="blueprint" x="100" y="184" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">focal diversity λ = 0</text>
+  <text class="muted" x="100" y="204" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">each model alone: 4 of 6</text>
+  <text class="ink" x="100" y="220" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" text-anchor="middle">majority vote: 4 of 6</text>
+  <line class="rule-soft" x1="189" y1="40" x2="189" y2="222" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <text class="ink" x="280" y="48" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">overlap in pairs</text>
+  <text class="muted" x="280" y="62" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">partly correlated</text>
+  <text class="muted" x="208" y="86" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">M1</text>
+  <rect class="oxblood-tint" x="224" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="224" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="229" y1="79" x2="237" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="237" y1="79" x2="229" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="blueprint-tint" x="246" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="246" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="oxblood-tint" x="268" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="268" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="273" y1="79" x2="281" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="281" y1="79" x2="273" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="blueprint-tint" x="290" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="290" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="312" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="312" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="334" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="334" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="muted" x="208" y="109" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">M2</text>
+  <rect class="oxblood-tint" x="224" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="224" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="229" y1="102" x2="237" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="237" y1="102" x2="229" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="oxblood-tint" x="246" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="246" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="251" y1="102" x2="259" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="259" y1="102" x2="251" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="blueprint-tint" x="268" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="268" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="290" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="290" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="312" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="312" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="334" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="334" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="muted" x="208" y="132" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">M3</text>
+  <rect class="blueprint-tint" x="224" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="224" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="oxblood-tint" x="246" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="246" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="251" y1="125" x2="259" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="259" y1="125" x2="251" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="oxblood-tint" x="268" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="268" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="273" y1="125" x2="281" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="281" y1="125" x2="273" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="blueprint-tint" x="290" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="290" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="312" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="312" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="334" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="334" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="muted" x="288" y="156" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">six questions →</text>
+  <text class="blueprint" x="280" y="184" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">focal diversity λ = 0.5</text>
+  <text class="muted" x="280" y="204" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">each model alone: 4 of 6</text>
+  <text class="ink" x="280" y="220" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" text-anchor="middle">majority vote: 3 of 6</text>
+  <line class="rule-soft" x1="369" y1="40" x2="369" y2="222" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <text class="ink" x="460" y="48" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">fail apart</text>
+  <text class="muted" x="460" y="62" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">no shared failure</text>
+  <text class="muted" x="388" y="86" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">M1</text>
+  <rect class="oxblood-tint" x="404" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="404" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="409" y1="79" x2="417" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="417" y1="79" x2="409" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="oxblood-tint" x="426" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="426" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="431" y1="79" x2="439" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="439" y1="79" x2="431" y2="87" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="blueprint-tint" x="448" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="448" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="470" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="470" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="492" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="492" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="514" y="74" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="514" y="74" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="muted" x="388" y="109" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">M2</text>
+  <rect class="blueprint-tint" x="404" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="404" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="426" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="426" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="oxblood-tint" x="448" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="448" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="453" y1="102" x2="461" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="461" y1="102" x2="453" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="oxblood-tint" x="470" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="470" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="475" y1="102" x2="483" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="483" y1="102" x2="475" y2="110" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="blueprint-tint" x="492" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="492" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="514" y="97" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="514" y="97" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="muted" x="388" y="132" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">M3</text>
+  <rect class="blueprint-tint" x="404" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="404" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="426" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="426" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="448" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="448" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="blueprint-tint" x="470" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="blueprint" x="470" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <rect class="oxblood-tint" x="492" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="492" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="497" y1="125" x2="505" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="505" y1="125" x2="497" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <rect class="oxblood-tint" x="514" y="120" width="18" height="18" rx="3" fill="currentColor"/>
+  <rect class="oxblood" x="514" y="120" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <line class="oxblood" x1="519" y1="125" x2="527" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <line class="oxblood" x1="527" y1="125" x2="519" y2="133" stroke="currentColor" stroke-width="1.2"/>
+  <text class="muted" x="468" y="156" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">six questions →</text>
+  <text class="blueprint" x="460" y="184" fill="currentColor" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">focal diversity λ = 1</text>
+  <text class="muted" x="460" y="204" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">each model alone: 4 of 6</text>
+  <text class="ink" x="460" y="220" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" text-anchor="middle">majority vote: 6 of 6</text>
+  <line class="rule-soft" x1="24" y1="236" x2="536" y2="236" stroke="currentColor" stroke-width="1.2"/>
+  <text class="ink" x="280" y="256" fill="currentColor" font-family="Fraunces, serif" font-size="11" font-style="italic" text-anchor="middle">more diversity does not always mean a better vote: the middle team scores below any member</text>
+  <text class="muted" x="280" y="274" fill="currentColor" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">our worked example of Eq. 10, not data from the paper · ✕ = wrong answer</text>
+</svg>

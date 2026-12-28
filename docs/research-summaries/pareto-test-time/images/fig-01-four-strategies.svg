@@ -1,0 +1,124 @@
+<svg viewBox="0 0 560 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four panels. Self-consistency: parallel samples then a vote. Self-refinement: draft, critique, revise in sequence. Multi-agent debate: agents exchange answers over rounds, then vote. Mixture-of-agents: parallel proposers feed a synthesizing aggregator.">
+  <style>
+    .ink { color: #1a1810; }
+    .muted { color: #5d553f; }
+    .rule { color: #d4c8a4; }
+    .oxblood { color: #8b1f2c; }
+    .blueprint { color: #1f4f7a; }
+    .sage { color: #4f6b3f; }
+    .oxblood-tint { color: rgba(139, 31, 44, 0.08); }
+    .blueprint-tint { color: rgba(31, 79, 122, 0.10); }
+    .sage-tint { color: rgba(79, 107, 63, 0.12); }
+    @media (prefers-color-scheme: dark) {
+      .ink { color: #ede2c4; }
+      .muted { color: #a89c7d; }
+      .rule { color: #3a3327; }
+      .oxblood { color: #e09098; }
+      .blueprint { color: #88c0e8; }
+      .sage { color: #b1c98c; }
+      .oxblood-tint { color: rgba(224, 144, 152, 0.12); }
+      .blueprint-tint { color: rgba(136, 192, 232, 0.14); }
+      .sage-tint { color: rgba(177, 201, 140, 0.16); }
+    }
+  </style>
+  <text class="muted" fill="currentColor" x="280" y="20" font-family="Fraunces, serif" font-size="13" text-anchor="middle" font-style="italic">four ways to spend the same extra compute</text>
+  <rect class="muted" stroke="currentColor" fill="none" stroke-width="1.3" x="12" y="34" width="262" height="142" rx="6"/>
+  <text class="muted" fill="currentColor" x="24" y="53" font-family="Fraunces, serif" font-size="12" text-anchor="start" font-style="italic">self-consistency</text>
+  <text class="ink" fill="currentColor" x="143" y="152" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">parallel only · n generations</text>
+  <text class="muted" fill="currentColor" x="143" y="167" font-family="Spectral, serif" font-size="9.5" text-anchor="middle" font-style="italic">cheapest useful step; flat past 10</text>
+  <circle class="blueprint-tint" fill="currentColor" cx="82" cy="72" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="82" cy="72" r="8"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="92" y1="72" x2="174.094" y2="90.1371"/>
+  <polygon class="muted" fill="currentColor" points="178.0,91.0 173.2,87.4 172.1,92.2"/>
+  <circle class="blueprint-tint" fill="currentColor" cx="82" cy="98" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="82" cy="98" r="8"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="92" y1="98" x2="174" y2="98"/>
+  <polygon class="muted" fill="currentColor" points="178.0,98.0 172.5,95.6 172.5,100.4"/>
+  <circle class="blueprint-tint" fill="currentColor" cx="82" cy="124" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="82" cy="124" r="8"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="92" y1="124" x2="174.094" y2="105.863"/>
+  <polygon class="muted" fill="currentColor" points="178.0,105.0 172.1,103.8 173.2,108.6"/>
+  <rect class="sage-tint" fill="currentColor" x="181" y="84" width="50" height="28" rx="5"/>
+  <rect class="sage" stroke="currentColor" fill="none" stroke-width="1.3" x="181" y="84" width="50" height="28" rx="5"/>
+  <text class="ink" fill="currentColor" x="206" y="102" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">vote</text>
+  <rect class="oxblood" stroke="currentColor" fill="none" stroke-width="1.3" x="286" y="34" width="262" height="142" rx="6"/>
+  <text class="oxblood" fill="currentColor" x="298" y="53" font-family="Fraunces, serif" font-size="12" text-anchor="start" font-style="italic">self-refinement</text>
+  <text class="ink" fill="currentColor" x="417" y="152" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">sequential only · 2 calls per iteration</text>
+  <text class="muted" fill="currentColor" x="417" y="167" font-family="Spectral, serif" font-size="9.5" text-anchor="middle" font-style="italic">below plain CoT on MMLU-Pro</text>
+  <rect class="blueprint-tint" fill="currentColor" x="300" y="84" width="62" height="28" rx="5"/>
+  <rect class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" x="300" y="84" width="62" height="28" rx="5"/>
+  <text class="ink" fill="currentColor" x="331" y="102" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">draft</text>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="363" y1="98" x2="376" y2="98"/>
+  <polygon class="muted" fill="currentColor" points="380.0,98.0 374.5,95.6 374.5,100.4"/>
+  <rect class="oxblood-tint" fill="currentColor" x="382" y="84" width="62" height="28" rx="5"/>
+  <rect class="oxblood" stroke="currentColor" fill="none" stroke-width="1.3" x="382" y="84" width="62" height="28" rx="5"/>
+  <text class="ink" fill="currentColor" x="413" y="102" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">critique</text>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="445" y1="98" x2="458" y2="98"/>
+  <polygon class="muted" fill="currentColor" points="462.0,98.0 456.5,95.6 456.5,100.4"/>
+  <rect class="oxblood-tint" fill="currentColor" x="464" y="84" width="62" height="28" rx="5"/>
+  <rect class="oxblood" stroke="currentColor" fill="none" stroke-width="1.3" x="464" y="84" width="62" height="28" rx="5"/>
+  <text class="ink" fill="currentColor" x="495" y="102" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">revise</text>
+  <text class="muted" fill="currentColor" x="417" y="131" font-family="Spectral, serif" font-size="9.5" text-anchor="middle" font-style="italic">the model marks its own work</text>
+  <rect class="sage" stroke="currentColor" fill="none" stroke-width="1.3" x="12" y="186" width="262" height="142" rx="6"/>
+  <text class="sage" fill="currentColor" x="24" y="205" font-family="Fraunces, serif" font-size="12" text-anchor="start" font-style="italic">multi-agent debate</text>
+  <text class="ink" fill="currentColor" x="143" y="304" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">agents × rounds, transcript kept</text>
+  <text class="muted" fill="currentColor" x="143" y="319" font-family="Spectral, serif" font-size="9.5" text-anchor="middle" font-style="italic">best with two rounds; context grows</text>
+  <circle class="blueprint-tint" fill="currentColor" cx="56" cy="224" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="56" cy="224" r="8"/>
+  <circle class="blueprint-tint" fill="currentColor" cx="136" cy="224" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="136" cy="224" r="8"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="146" y1="224" x2="190.281" y2="241.528"/>
+  <polygon class="muted" fill="currentColor" points="194.0,243.0 189.8,238.7 188.0,243.3"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="65" y1="224" x2="122" y2="224"/>
+  <polygon class="muted" fill="currentColor" points="126.0,224.0 120.5,221.6 120.5,226.4"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="65" y1="224" x2="122.278" y2="246.536"/>
+  <polygon class="muted" fill="currentColor" points="126.0,248.0 121.8,243.7 120.0,248.3"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="65" y1="224" x2="122.857" y2="269.526"/>
+  <polygon class="muted" fill="currentColor" points="126.0,272.0 123.2,266.7 120.2,270.5"/>
+  <circle class="blueprint-tint" fill="currentColor" cx="56" cy="250" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="56" cy="250" r="8"/>
+  <circle class="blueprint-tint" fill="currentColor" cx="136" cy="250" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="136" cy="250" r="8"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="146" y1="250" x2="190" y2="250"/>
+  <polygon class="muted" fill="currentColor" points="194.0,250.0 188.5,247.6 188.5,252.4"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="65" y1="250" x2="122.278" y2="227.464"/>
+  <polygon class="muted" fill="currentColor" points="126.0,226.0 120.0,225.7 121.8,230.3"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="65" y1="250" x2="122" y2="250"/>
+  <polygon class="muted" fill="currentColor" points="126.0,250.0 120.5,247.6 120.5,252.4"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="65" y1="250" x2="122.278" y2="272.536"/>
+  <polygon class="muted" fill="currentColor" points="126.0,274.0 121.8,269.7 120.0,274.3"/>
+  <circle class="blueprint-tint" fill="currentColor" cx="56" cy="276" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="56" cy="276" r="8"/>
+  <circle class="blueprint-tint" fill="currentColor" cx="136" cy="276" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="136" cy="276" r="8"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="146" y1="276" x2="190.281" y2="258.472"/>
+  <polygon class="muted" fill="currentColor" points="194.0,257.0 188.0,256.7 189.8,261.3"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="65" y1="276" x2="122.857" y2="230.474"/>
+  <polygon class="muted" fill="currentColor" points="126.0,228.0 120.2,229.5 123.2,233.3"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="65" y1="276" x2="122.278" y2="253.464"/>
+  <polygon class="muted" fill="currentColor" points="126.0,252.0 120.0,251.7 121.8,256.3"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="65" y1="276" x2="122" y2="276"/>
+  <polygon class="muted" fill="currentColor" points="126.0,276.0 120.5,273.6 120.5,278.4"/>
+  <rect class="sage-tint" fill="currentColor" x="197" y="236" width="50" height="28" rx="5"/>
+  <rect class="sage" stroke="currentColor" fill="none" stroke-width="1.3" x="197" y="236" width="50" height="28" rx="5"/>
+  <text class="ink" fill="currentColor" x="222" y="254" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">vote</text>
+  <rect class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" x="286" y="186" width="262" height="142" rx="6"/>
+  <text class="blueprint" fill="currentColor" x="298" y="205" font-family="Fraunces, serif" font-size="12" text-anchor="start" font-style="italic">mixture-of-agents</text>
+  <text class="ink" fill="currentColor" x="417" y="304" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" text-anchor="middle">proposers × (layers − 1) + 1 aggregator</text>
+  <text class="muted" fill="currentColor" x="417" y="319" font-family="Spectral, serif" font-size="9.5" text-anchor="middle" font-style="italic">nearly all of the front past 3×</text>
+  <circle class="blueprint-tint" fill="currentColor" cx="356" cy="224" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="356" cy="224" r="8"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="366" y1="224" x2="436.126" y2="242.005"/>
+  <polygon class="muted" fill="currentColor" points="440.0,243.0 435.3,239.3 434.1,244.0"/>
+  <circle class="blueprint-tint" fill="currentColor" cx="356" cy="250" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="356" cy="250" r="8"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="366" y1="250" x2="436" y2="250"/>
+  <polygon class="muted" fill="currentColor" points="440.0,250.0 434.5,247.6 434.5,252.4"/>
+  <circle class="blueprint-tint" fill="currentColor" cx="356" cy="276" r="8"/>
+  <circle class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" cx="356" cy="276" r="8"/>
+  <line class="muted" stroke="currentColor" stroke-width="1.1" x1="366" y1="276" x2="436.126" y2="257.995"/>
+  <polygon class="muted" fill="currentColor" points="440.0,257.0 434.1,256.0 435.3,260.7"/>
+  <rect class="blueprint-tint" fill="currentColor" x="443" y="236" width="74" height="28" rx="5"/>
+  <rect class="blueprint" stroke="currentColor" fill="none" stroke-width="1.3" x="443" y="236" width="74" height="28" rx="5"/>
+  <text class="ink" fill="currentColor" x="480" y="254" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" text-anchor="middle">synthesize</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg viewBox="0 0 640 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two-column mapping: test-time compute constructs on the left in oxblood map by dashed lines to harebrain constructs on the right in blueprint.">
+  <style>
+    .ink            { color: #1a1810; }
+    .muted          { color: #5d553f; }
+    .rule-soft      { color: #d4c8a4; }
+    .oxblood        { color: #8b1f2c; }
+    .blueprint      { color: #1f4f7a; }
+    .sage           { color: #4f6b3f; }
+    .blueprint-tint { color: rgba(31, 79, 122, 0.08); }
+    .oxblood-tint   { color: rgba(139, 31, 44, 0.08); }
+    .sage-tint      { color: rgba(79, 107, 63, 0.12); }
+    @media (prefers-color-scheme: dark) {
+      .ink            { color: #ede2c4; }
+      .muted          { color: #a89c7d; }
+      .rule-soft      { color: #3a3327; }
+      .oxblood        { color: #e09098; }
+      .blueprint      { color: #88c0e8; }
+      .sage           { color: #b1c98c; }
+      .blueprint-tint { color: rgba(136, 192, 232, 0.10); }
+      .oxblood-tint   { color: rgba(224, 144, 152, 0.12); }
+      .sage-tint      { color: rgba(177, 201, 140, 0.16); }
+    }
+  </style>
+  <text class="oxblood" x="144" y="22" fill="currentColor" font-family="Fraunces, Georgia, serif" font-size="14" text-anchor="middle" font-style="italic">test-time compute</text>
+  <text class="blueprint" x="496" y="22" fill="currentColor" font-family="Fraunces, Georgia, serif" font-size="14" text-anchor="middle" font-style="italic">harebrain</text>
+  <rect class="oxblood-tint" x="14" y="34" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="34" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="144" y="54.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">proposer (LLM, revision model)</text>
+  <rect class="blueprint-tint" x="366" y="34" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="366" y="34" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="496" y="54.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">LLM call at a leaf state</text>
+  <line class="muted" x1="277" y1="50" x2="363" y2="50" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="74" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="74" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="144" y="94.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">verifier (PRM or ORM)</text>
+  <rect class="blueprint-tint" x="366" y="74" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="366" y="74" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="496" y="94.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">soft critic: scores, never proves</text>
+  <line class="muted" x1="277" y1="90" x2="363" y2="90" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="114" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="114" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="144" y="134.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">verifier-weighted answer selection</text>
+  <rect class="blueprint-tint" x="366" y="114" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="366" y="114" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="496" y="134.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">utility scorer over candidates</text>
+  <line class="muted" x1="277" y1="130" x2="363" y2="130" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="154" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="154" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="144" y="174.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">sequential revision chain</text>
+  <rect class="blueprint-tint" x="366" y="154" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="366" y="154" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="496" y="174.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">bounded self-loop with best-so-far kept</text>
+  <line class="muted" x1="277" y1="170" x2="363" y2="170" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="194" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="194" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="144" y="214.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">N parallel samples</text>
+  <rect class="blueprint-tint" x="366" y="194" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="366" y="194" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="496" y="214.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">orthogonal regions, same leaf task</text>
+  <line class="muted" x1="277" y1="210" x2="363" y2="210" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="234" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="234" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="144" y="254.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">difficulty bin → strategy</text>
+  <rect class="blueprint-tint" x="366" y="234" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="366" y="234" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="496" y="254.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">guard that routes on a difficulty slot</text>
+  <line class="muted" x1="277" y1="250" x2="363" y2="250" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="274" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="274" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="144" y="294.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">generation budget N</text>
+  <rect class="blueprint-tint" x="366" y="274" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="366" y="274" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="496" y="294.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">budget slot with a @priority HALT</text>
+  <line class="muted" x1="277" y1="290" x2="363" y2="290" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="314" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="314" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="144" y="334.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">over-optimised verifier</text>
+  <rect class="blueprint-tint" x="366" y="314" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="366" y="314" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="496" y="334.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">Director signal: score up, progress flat</text>
+  <line class="muted" x1="277" y1="330" x2="363" y2="330" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect class="oxblood-tint" x="14" y="354" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="oxblood" x="14" y="354" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="144" y="374.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">hardest bin: almost no gain</text>
+  <rect class="blueprint-tint" x="366" y="354" width="260" height="32" rx="5" fill="currentColor"/>
+  <rect class="blueprint" x="366" y="354" width="260" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+  <text class="ink" x="496" y="374.5" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="12" text-anchor="middle">escalation: a bigger brain or a human</text>
+  <line class="muted" x1="277" y1="370" x2="363" y2="370" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text class="muted" x="320" y="416" fill="currentColor" font-family="Spectral, Georgia, serif" font-size="11.5" text-anchor="middle" font-style="italic">the right column is our proposal; the paper tests no chart, no agents, and no mixed models</text>
+</svg>
