@@ -1,0 +1,156 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jev as a transition decider inside an MPL chart. The Work state is an LLM leaf. Assess makes one Jev call per tick across the seam and routes on the typed verdict: continue back to Work, stuck to Replan, claim_done to Verify, and low confidence to Escalate. Verify runs the sound check(), never Jev. A deterministic priority guard sends any state to Abort when the step budget is spent, also never Jev.">
+  <style>
+    .ink            { color: #1a1810; }
+    .muted          { color: #5d553f; }
+    .rule-soft      { color: #d4c8a4; }
+    .oxblood        { color: #8b1f2c; }
+    .blueprint      { color: #1f4f7a; }
+    .sage           { color: #4f6b3f; }
+    .blueprint-tint { color: rgba(31, 79, 122, 0.07); }
+    .oxblood-tint   { color: rgba(139, 31, 44, 0.06); }
+    .sage-tint      { color: rgba(79, 107, 63, 0.08); }
+    @media (prefers-color-scheme: dark) {
+      .ink            { color: #ede2c4; }
+      .muted          { color: #a89c7d; }
+      .rule-soft      { color: #3a3327; }
+      .oxblood        { color: #e09098; }
+      .blueprint      { color: #88c0e8; }
+      .sage           { color: #b1c98c; }
+      .blueprint-tint { color: rgba(136, 192, 232, 0.10); }
+      .oxblood-tint   { color: rgba(224, 144, 152, 0.10); }
+      .sage-tint      { color: rgba(177, 201, 140, 0.10); }
+    }
+  </style>
+
+  <!-- chart frame -->
+  <g class="blueprint" stroke="currentColor" fill="currentColor">
+    <rect x="16" y="36" width="428" height="330" rx="10" stroke-width="1" stroke-dasharray="5 3" fill="none"/>
+    <text x="28" y="26" font-family="Fraunces, serif" font-size="13" font-style="italic" stroke="none">machine Agent &#8212; the cage</text>
+  </g>
+
+  <!-- states: tints -->
+  <g class="blueprint-tint" stroke="none" fill="currentColor">
+    <rect x="36"  y="64"  width="130" height="48" rx="8"/>
+    <rect x="260" y="64"  width="150" height="48" rx="8"/>
+    <rect x="36"  y="180" width="130" height="48" rx="8"/>
+    <rect x="260" y="180" width="120" height="48" rx="8"/>
+    <rect x="260" y="296" width="120" height="48" rx="8"/>
+  </g>
+  <g class="sage-tint" stroke="none" fill="currentColor">
+    <rect x="36" y="296" width="130" height="48" rx="8"/>
+  </g>
+
+  <!-- states: outlines + labels -->
+  <g class="blueprint" stroke="currentColor" fill="currentColor">
+    <rect x="36"  y="64"  width="130" height="48" rx="8" stroke-width="1.3" fill="none"/>
+    <text x="101" y="84"  font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle" stroke="none">Work</text>
+    <text x="101" y="101" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="middle" stroke="none">LLM leaf &#183; System Two</text>
+
+    <rect x="260" y="64"  width="150" height="48" rx="8" stroke-width="1.6" fill="none"/>
+    <text x="335" y="84"  font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle" stroke="none">Assess</text>
+    <text x="335" y="101" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="middle" stroke="none">one Jev call per tick</text>
+
+    <rect x="36"  y="180" width="130" height="48" rx="8" stroke-width="1.3" fill="none"/>
+    <text x="101" y="200" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle" stroke="none">Replan</text>
+    <text x="101" y="217" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="middle" stroke="none">vary the approach</text>
+
+    <rect x="260" y="180" width="120" height="48" rx="8" stroke-width="1.3" fill="none"/>
+    <text x="320" y="200" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle" stroke="none">Verify</text>
+    <text x="320" y="217" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="middle" stroke="none">check() &#183; sound</text>
+
+    <rect x="260" y="296" width="120" height="48" rx="8" stroke-width="1.3" fill="none"/>
+    <text x="320" y="316" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle" stroke="none">Escalate</text>
+    <text x="320" y="333" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="middle" stroke="none">System Two or human</text>
+  </g>
+  <g class="sage" stroke="currentColor" fill="currentColor">
+    <rect x="36" y="296" width="130" height="48" rx="8" stroke-width="1.3" fill="none"/>
+    <text x="101" y="316" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle" stroke="none">Abort</text>
+    <text x="101" y="333" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="middle" stroke="none">terminal</text>
+  </g>
+
+  <!-- transitions -->
+  <g class="blueprint" stroke="currentColor" fill="currentColor">
+    <!-- Work -> Assess -->
+    <line x1="166" y1="78" x2="254" y2="78" stroke-width="1.2"/>
+    <polygon points="259,78 253,75 253,81" stroke="none"/>
+    <text x="212" y="72" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="middle" stroke="none">act(cmd)</text>
+    <!-- Assess -> Work : continue -->
+    <line x1="258" y1="100" x2="172" y2="100" stroke-width="1.2"/>
+    <polygon points="167,100 173,97 173,103" stroke="none"/>
+    <text x="212" y="118" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="middle" stroke="none">continue &#183; p&#8805;&#964;</text>
+    <!-- Assess -> Replan : stuck -->
+    <line x1="266" y1="112" x2="170" y2="178" stroke-width="1.2"/>
+    <polygon points="166,181 170,175 174,180" stroke="none"/>
+    <text x="226" y="160" font-family="JetBrains Mono, monospace" font-size="7.5" stroke="none">stuck &#183; noul&#8805;&#964;</text>
+    <!-- Replan -> Work -->
+    <line x1="101" y1="180" x2="101" y2="118" stroke-width="1.2"/>
+    <polygon points="101,113 98,119 104,119" stroke="none"/>
+    <text x="95" y="150" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="end" stroke="none">retry</text>
+    <!-- Assess -> Verify : claim_done -->
+    <line x1="320" y1="112" x2="320" y2="174" stroke-width="1.2"/>
+    <polygon points="320,179 317,173 323,173" stroke="none"/>
+    <text x="326" y="136" font-family="JetBrains Mono, monospace" font-size="7.5" stroke="none">claim_done</text>
+    <text x="326" y="147" font-family="JetBrains Mono, monospace" font-size="7.5" stroke="none">p&#8805;&#964;</text>
+  </g>
+  <!-- Assess -> Escalate : low confidence (oxblood: the confidence axis) -->
+  <g class="oxblood" stroke="currentColor" fill="currentColor">
+    <polyline points="398,112 398,320 386,320" stroke-width="1.3" fill="none"/>
+    <polygon points="381,320 387,317 387,323" stroke="none"/>
+    <text transform="translate(408,150) rotate(90)" font-family="JetBrains Mono, monospace" font-size="8" stroke="none">confidence &lt; &#964; &#8658; escalate</text>
+  </g>
+  <!-- deterministic budget guard -->
+  <g class="sage" stroke="currentColor" fill="currentColor">
+    <line x1="101" y1="244" x2="101" y2="290" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <polygon points="101,295 98,289 104,289" stroke="none"/>
+    <text x="110" y="262" font-family="JetBrains Mono, monospace" font-size="7.5" stroke="none">@priority &#183; any state</text>
+    <text x="110" y="274" font-family="JetBrains Mono, monospace" font-size="7.5" stroke="none">steps &#8805; max_steps</text>
+  </g>
+
+  <!-- seam -->
+  <g class="muted" stroke="currentColor" fill="currentColor">
+    <line x1="462" y1="40" x2="462" y2="366" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="462" y="26" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle" letter-spacing="0.1em" stroke="none">SEAM</text>
+  </g>
+  <!-- calls across the seam -->
+  <g class="oxblood" stroke="currentColor" fill="currentColor">
+    <line x1="410" y1="78" x2="480" y2="78" stroke-width="1.1"/>
+    <polygon points="485,78 479,75 479,81" stroke="none"/>
+    <text x="414" y="72" font-family="JetBrains Mono, monospace" font-size="7" stroke="none">ask</text>
+    <line x1="485" y1="96" x2="415" y2="96" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <polygon points="410,96 416,93 416,99" stroke="none"/>
+    <text x="414" y="107" font-family="JetBrains Mono, monospace" font-size="7" stroke="none">verdict</text>
+  </g>
+
+  <!-- Jev box -->
+  <g class="oxblood-tint" stroke="none" fill="currentColor">
+    <rect x="486" y="50" width="140" height="120" rx="8"/>
+  </g>
+  <g class="oxblood" stroke="currentColor" fill="currentColor">
+    <rect x="486" y="50" width="140" height="120" rx="8" stroke-width="1.4" fill="none"/>
+    <text x="556" y="72" font-family="Fraunces, serif" font-size="13" font-style="italic" text-anchor="middle" stroke="none">Jev</text>
+    <text x="556" y="86" font-family="JetBrains Mono, monospace" font-size="7.5" text-anchor="middle" stroke="none">System One &#183; typed</text>
+    <line x1="498" y1="94" x2="614" y2="94" stroke-width="0.6" stroke-dasharray="2 2"/>
+    <text x="496" y="110" font-family="JetBrains Mono, monospace" font-size="7.5" stroke="none">next: Choice{</text>
+    <text x="504" y="122" font-family="JetBrains Mono, monospace" font-size="7.5" stroke="none">continue, claim_done}</text>
+    <text x="496" y="136" font-family="JetBrains Mono, monospace" font-size="7.5" stroke="none">stuck: Noul</text>
+    <text x="496" y="158" font-family="JetBrains Mono, monospace" font-size="7.5" stroke="none">70&#8211;500 ms &#183; ~$0.04/MTok</text>
+  </g>
+
+  <!-- what never crosses the seam -->
+  <g class="muted" stroke="none" fill="currentColor">
+    <text x="486" y="200" font-family="Fraunces, serif" font-size="11" font-style="italic">never asked of Jev</text>
+    <text x="486" y="218" font-family="JetBrains Mono, monospace" font-size="7.5">&#183; counters, budgets, dates</text>
+    <text x="486" y="231" font-family="JetBrains Mono, monospace" font-size="7.5">&#183; the sound check()</text>
+    <text x="486" y="244" font-family="JetBrains Mono, monospace" font-size="7.5">&#183; the shell command itself</text>
+  </g>
+
+  <!-- legend -->
+  <g class="rule-soft" stroke="currentColor" fill="none">
+    <line x1="16" y1="378" x2="626" y2="378" stroke-width="1"/>
+  </g>
+  <g stroke="none" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="8">
+    <text class="blueprint" x="16"  y="394">blueprint &#8212; MPL chart</text>
+    <text class="oxblood"   x="170" y="394">oxblood &#8212; Jev and its confidence axis</text>
+    <text class="sage"      x="400" y="394">sage &#8212; deterministic, never Jev</text>
+  </g>
+</svg>

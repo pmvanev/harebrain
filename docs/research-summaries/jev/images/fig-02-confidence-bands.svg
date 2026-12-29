@@ -1,0 +1,83 @@
+<svg viewBox="0 0 620 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Confidence-gated routing. A confidence axis from 0 to 1 split into three bands: below 0.5 do not act and route to a human or a slower system; 0.5 to 0.8 proceed with confirmation; above 0.8 act automatically. A second axis shows risk-scaled thresholds: about 0.6 for a read-only action and above 0.9 for a destructive one.">
+  <style>
+    .ink            { color: #1a1810; }
+    .muted          { color: #5d553f; }
+    .rule-soft      { color: #d4c8a4; }
+    .oxblood        { color: #8b1f2c; }
+    .sage           { color: #4f6b3f; }
+    .oxblood-tint   { color: rgba(139, 31, 44, 0.08); }
+    .muted-tint     { color: rgba(93, 85, 63, 0.08); }
+    .sage-tint      { color: rgba(79, 107, 63, 0.10); }
+    @media (prefers-color-scheme: dark) {
+      .ink            { color: #ede2c4; }
+      .muted          { color: #a89c7d; }
+      .rule-soft      { color: #3a3327; }
+      .oxblood        { color: #e09098; }
+      .sage           { color: #b1c98c; }
+      .oxblood-tint   { color: rgba(224, 144, 152, 0.12); }
+      .muted-tint     { color: rgba(168, 156, 125, 0.12); }
+      .sage-tint      { color: rgba(177, 201, 140, 0.12); }
+    }
+  </style>
+
+  <g class="ink" stroke="none" fill="currentColor">
+    <text x="60" y="30" font-family="Fraunces, serif" font-size="14" font-style="italic">confidence-gated routing</text>
+  </g>
+
+  <!-- bands: axis 60..560 maps 0..1 -->
+  <g class="oxblood-tint" stroke="none" fill="currentColor"><rect x="60" y="48" width="250" height="56"/></g>
+  <g class="muted-tint"   stroke="none" fill="currentColor"><rect x="310" y="48" width="150" height="56"/></g>
+  <g class="sage-tint"    stroke="none" fill="currentColor"><rect x="460" y="48" width="100" height="56"/></g>
+
+  <g class="oxblood" stroke="none" fill="currentColor">
+    <text x="185" y="72" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">do not act</text>
+    <text x="185" y="90" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">human &#183; clarify &#183; slower system</text>
+  </g>
+  <g class="muted" stroke="none" fill="currentColor">
+    <text x="385" y="72" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">proceed with care</text>
+    <text x="385" y="90" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">confirm &#183; flag &#183; gather more</text>
+  </g>
+  <g class="sage" stroke="none" fill="currentColor">
+    <text x="510" y="72" font-family="Fraunces, serif" font-size="12" font-style="italic" text-anchor="middle">act</text>
+    <text x="510" y="90" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">automatically</text>
+  </g>
+
+  <!-- axis 1 -->
+  <g class="muted" stroke="currentColor" fill="currentColor">
+    <line x1="60" y1="104" x2="560" y2="104" stroke-width="1.2"/>
+    <line x1="60"  y1="104" x2="60"  y2="110" stroke-width="1"/>
+    <line x1="310" y1="104" x2="310" y2="110" stroke-width="1"/>
+    <line x1="460" y1="104" x2="460" y2="110" stroke-width="1"/>
+    <line x1="560" y1="104" x2="560" y2="110" stroke-width="1"/>
+    <text x="60"  y="122" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle" stroke="none">0</text>
+    <text x="310" y="122" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle" stroke="none">0.5</text>
+    <text x="460" y="122" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle" stroke="none">0.8</text>
+    <text x="560" y="122" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle" stroke="none">1</text>
+  </g>
+
+  <g class="rule-soft" stroke="currentColor" fill="none">
+    <line x1="40" y1="140" x2="580" y2="140" stroke-width="1"/>
+  </g>
+
+  <!-- axis 2: risk-scaled thresholds -->
+  <g class="ink" stroke="none" fill="currentColor">
+    <text x="60" y="166" font-family="Fraunces, serif" font-size="12" font-style="italic">risk-scaled thresholds &#8212; your code encodes the tolerance</text>
+  </g>
+  <g class="muted" stroke="currentColor" fill="currentColor">
+    <line x1="60" y1="206" x2="560" y2="206" stroke-width="1.2"/>
+  </g>
+  <g class="sage" stroke="currentColor" fill="currentColor">
+    <line x1="360" y1="186" x2="360" y2="206" stroke-width="1.6"/>
+    <polygon points="360,208 356,214 364,214" stroke="none"/>
+    <text x="360" y="182" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle" stroke="none">read-only &#964; &#8776; 0.6</text>
+  </g>
+  <g class="oxblood" stroke="currentColor" fill="currentColor">
+    <line x1="510" y1="186" x2="510" y2="206" stroke-width="1.6"/>
+    <polygon points="510,208 506,214 514,214" stroke="none"/>
+    <text x="510" y="182" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle" stroke="none">destructive &#964; &gt; 0.9</text>
+  </g>
+
+  <g class="muted" stroke="none" fill="currentColor">
+    <text x="310" y="244" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle">confidence = (k&#183;p&#8344;&#8336;&#8339; &#8722; 1) / (k &#8722; 1) &#183; a rescaled peak &#8212; the calibration claim lives in the probabilities</text>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg width="210" height="62" viewBox="0 0 210 62" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jev glyph: a state box feeds a Jev block in one pass; three probability bars come out, the tallest marked 0.88, beside a 100 ms clock.">
+  <style>
+    .ink            { color: #1a1810; }
+    .muted          { color: #5d553f; }
+    .oxblood        { color: #8b1f2c; }
+    .blueprint      { color: #1f4f7a; }
+    .sage           { color: #4f6b3f; }
+    .blueprint-tint { color: rgba(31, 79, 122, 0.08); }
+    .oxblood-tint   { color: rgba(139, 31, 44, 0.06); }
+    @media (prefers-color-scheme: dark) {
+      .ink            { color: #ede2c4; }
+      .muted          { color: #a89c7d; }
+      .oxblood        { color: #e09098; }
+      .blueprint      { color: #88c0e8; }
+      .sage           { color: #b1c98c; }
+      .blueprint-tint { color: rgba(136, 192, 232, 0.10); }
+      .oxblood-tint   { color: rgba(224, 144, 152, 0.10); }
+    }
+  </style>
+  <!-- state box -->
+  <g class="blueprint-tint" stroke="none" fill="currentColor">
+    <rect x="4" y="16" width="44" height="26" rx="4"/>
+  </g>
+  <g class="blueprint" stroke="currentColor" fill="currentColor">
+    <rect x="4" y="16" width="44" height="26" rx="4" stroke-width="1.3" fill="none"/>
+    <text x="26" y="32" font-family="ui-monospace, monospace" font-size="8" text-anchor="middle" stroke="none">state</text>
+  </g>
+  <!-- one-pass arrow -->
+  <g class="oxblood" stroke="currentColor" fill="currentColor">
+    <line x1="50" y1="29" x2="74" y2="29" stroke-width="1.3"/>
+    <polygon points="78,29 72,26 72,32" stroke="none"/>
+    <text x="63" y="22" font-family="ui-monospace, monospace" font-size="6" text-anchor="middle" stroke="none">1 pass</text>
+  </g>
+  <!-- Jev block -->
+  <g class="oxblood-tint" stroke="none" fill="currentColor">
+    <rect x="80" y="12" width="46" height="34" rx="6"/>
+  </g>
+  <g class="oxblood" stroke="currentColor" fill="currentColor">
+    <rect x="80" y="12" width="46" height="34" rx="6" stroke-width="1.4" fill="none"/>
+    <text x="103" y="33" font-family="ui-monospace, monospace" font-size="9" text-anchor="middle" letter-spacing="0.06em" stroke="none">JEV</text>
+    <line x1="128" y1="29" x2="140" y2="29" stroke-width="1.3"/>
+    <polygon points="144,29 138,26 138,32" stroke="none"/>
+  </g>
+  <!-- probability bars -->
+  <g class="muted" stroke="currentColor" fill="currentColor">
+    <line x1="148" y1="46" x2="182" y2="46" stroke-width="0.8"/>
+    <rect x="150" y="43" width="8" height="3" stroke="none"/>
+    <rect x="174" y="42" width="8" height="4" stroke="none"/>
+  </g>
+  <g class="oxblood" stroke="none" fill="currentColor">
+    <rect x="162" y="19" width="8" height="27"/>
+    <text x="166" y="14" font-family="ui-monospace, monospace" font-size="7" text-anchor="middle">0.88</text>
+  </g>
+  <!-- 100 ms clock -->
+  <g class="muted" stroke="currentColor" fill="currentColor">
+    <circle cx="196" cy="29" r="8" stroke-width="1.1" fill="none"/>
+    <line x1="196" y1="29" x2="196" y2="23" stroke-width="1"/>
+    <line x1="196" y1="29" x2="200" y2="31" stroke-width="1"/>
+    <text x="196" y="51" font-family="ui-monospace, monospace" font-size="6" text-anchor="middle" stroke="none">100 ms</text>
+  </g>
+</svg>
