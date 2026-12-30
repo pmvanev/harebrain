@@ -17,6 +17,7 @@ Design notes for PHAROS, a planned agent harness driven by MPL charts:
 
 - [PHAROS: what we discussed](docs/pharos/pharos-conversation.md): the harness, its command line, and Terminal-Bench as the test.
 - [MPL and LangGraph: what we discussed](docs/pharos/mpl-langgraph-conversation.md): what MPL adds, how a LangGraph backend would work, and what could be proved.
+- [PHAROS, its rivals, and Jev: what we discussed](docs/pharos/pharos-scope-conversation.md): whether to build it or extend existing tools, and where Jev could fit.
 
 ## Research summaries
 

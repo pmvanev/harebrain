@@ -87,4 +87,5 @@ A guardrail in a prompt can be disobeyed; a capability that the agent never rece
 ## Related
 
 - [PHAROS: what we discussed](pharos-conversation.md)
+- [PHAROS, its rivals, and Jev: what we discussed](pharos-scope-conversation.md)
 - Cards: [#1 Extend MPL to compile to LangGraph](https://github.com/pmvanev/harebrain/issues/1) and [#2 Build PHAROS and run it on Terminal-Bench](https://github.com/pmvanev/harebrain/issues/2)

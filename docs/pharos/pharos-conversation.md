@@ -88,4 +88,5 @@ The conversation proposed: MPL-to-LangGraph compiler, runtime and supervisor, he
 ## Related
 
 - [MPL and LangGraph: what we discussed](mpl-langgraph-conversation.md)
+- [PHAROS, its rivals, and Jev: what we discussed](pharos-scope-conversation.md)
 - Cards: [#2 Build PHAROS and run it on Terminal-Bench](https://github.com/pmvanev/harebrain/issues/2) and [#1 Extend MPL to compile to LangGraph](https://github.com/pmvanev/harebrain/issues/1)
